@@ -130,6 +130,7 @@ footer {
 footer nav {
   display: flex;
   justify-content: space-between;
+  width:100%;
 }
 footer nav ul {
   display: flex;
@@ -206,12 +207,6 @@ footer .footerLogo{
   opacity: 0.9;
 }
 
-/* Card */
-.card {
-  padding: 1rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
 
 /* Hero */
 .hero {
@@ -331,3 +326,63 @@ textarea {
     }
 }
 
+.clarity{
+  display:flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+/* Card */
+.clarity .card {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+/* ==========================================================================
+   BREAKPOINT 1: Small Phones / Large Mobile (320px – 767px)
+   ========================================================================== */
+@media (min-width: 320px) and (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 2: Tablet (768px – 1023px)
+   ========================================================================== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    max-width: 768px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 3: Laptop / Small Desktop (1024px – 1279px)
+   ========================================================================== */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .container {
+    max-width: 1024px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 4: Standard Desktop (1280px – 1535px)
+   ========================================================================== */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  .container {
+    max-width: 1200px;
+    
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT 5: Large / Widescreen Desktop (1536px and up)
+   ========================================================================== */
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1360px;
+    
+  }
+}
