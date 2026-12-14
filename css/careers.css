@@ -1,0 +1,257 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    min-height: 100vh;
+    background: linear-gradient(
+        180deg,
+        #91bddb 0%,
+        #b9d4e3 50%,
+        #e8dfc9 100%
+    );
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 13px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Back to Careers */
+
+.back {
+    text-align: center;
+    margin: 65px 0 35px;
+}
+
+.back a {
+    color: #222;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* Main Job Container */
+
+.job-card {
+    background-color: #faf9f5;
+    max-width: 760px;
+    margin: 0 auto 90px;
+    padding: 40px;
+    border-radius: 16px;
+    position: relative;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+h1 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    margin: 0;
+}
+
+.location {
+    color: #777;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+/* Apply Button */
+
+.apply-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.apply-button:hover {
+    background-color: #444;
+}
+
+/* Job Description */
+
+.intro {
+    margin-top: 24px;
+    margin-bottom: 45px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #deded8;
+    margin: 35px 0 45px;
+}
+
+section {
+    margin-bottom: 48px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 22px;
+    letter-spacing: -0.5px;
+}
+
+p,
+li {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Company Benefits */
+
+.benefits {
+    position: relative;
+}
+
+/* Decorative Aetherfield Logo */
+
+.stamp {
+    width: 220px;
+    height: 110px;
+    color: #649bc4;
+    position: absolute;
+    right: -85px;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(8deg);
+}
+
+.oval {
+    position: absolute;
+    border: 1.5px solid #649bc4;
+    border-radius: 50%;
+    height: 100%;
+}
+
+.oval-one {
+    width: 100%;
+}
+
+.oval-two {
+    width: 70%;
+}
+
+.oval-three {
+    width: 45%;
+}
+
+.stamp-text {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1;
+}
+
+/* Bottom Application Section */
+
+.bottom-section {
+    text-align: center;
+    margin-top: 75px;
+    margin-bottom: 0;
+}
+
+.bottom-section h2 {
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+/* Yellow Footer */
+
+footer {
+    background-color: #e6e92b;
+    padding: 25px 4%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+}
+
+footer a {
+    color: #222;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+/* Mobile Screen Adjustments */
+
+@media (max-width: 800px) {
+
+    .job-card {
+        margin: 0 20px 60px;
+        padding: 25px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .bottom-section h2 {
+        font-size: 25px;
+    }
+
+    .stamp {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin-left: auto;
+        margin-top: 20px;
+    }
+}

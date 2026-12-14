@@ -346,6 +346,73 @@ textarea {
     
   }
 }
+.case-study {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    background-color: #f8f8f4;
+}
+
+.case-study-image {
+    width: 50%;
+    max-width: 550px;
+}
+
+.case-study-image img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.case-study-content {
+    width: 45%;
+    max-width: 450px;
+}
+
+.case-study-content h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.case-study-content p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+.case-study-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 14px 22px;
+    font-family: monospace;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-button:hover {
+    background-color: #444444;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .case-study-image,
+    .case-study-content {
+        width: 100%;
+    }
+}
+
 
 /* ==========================================================================
    BREAKPOINT 2: Tablet (768px – 1023px)
@@ -356,6 +423,73 @@ textarea {
     
   }
 }
+.case-study {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    background-color: #f8f8f4;
+}
+
+.case-study-image {
+    width: 50%;
+    max-width: 550px;
+}
+
+.case-study-image img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.case-study-content {
+    width: 45%;
+    max-width: 450px;
+}
+
+.case-study-content h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.case-study-content p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+.case-study-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 14px 22px;
+    font-family: monospace;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-button:hover {
+    background-color: #444444;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .case-study-image,
+    .case-study-content {
+        width: 100%;
+    }
+}
+
 
 /* ==========================================================================
    BREAKPOINT 3: Laptop / Small Desktop (1024px – 1279px)
@@ -366,6 +500,73 @@ textarea {
     
   }
 }
+.case-study {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    background-color: #f8f8f4;
+}
+
+.case-study-image {
+    width: 50%;
+    max-width: 550px;
+}
+
+.case-study-image img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.case-study-content {
+    width: 45%;
+    max-width: 450px;
+}
+
+.case-study-content h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.case-study-content p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+.case-study-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 14px 22px;
+    font-family: monospace;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-button:hover {
+    background-color: #444444;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .case-study-image,
+    .case-study-content {
+        width: 100%;
+    }
+}
+
 
 /* ==========================================================================
    BREAKPOINT 4: Standard Desktop (1280px – 1535px)
@@ -376,6 +577,73 @@ textarea {
     
   }
 }
+.case-study {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    background-color: #f8f8f4;
+}
+
+.case-study-image {
+    width: 50%;
+    max-width: 550px;
+}
+
+.case-study-image img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.case-study-content {
+    width: 45%;
+    max-width: 450px;
+}
+
+.case-study-content h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.case-study-content p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+.case-study-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 14px 22px;
+    font-family: monospace;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-button:hover {
+    background-color: #444444;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .case-study-image,
+    .case-study-content {
+        width: 100%;
+    }
+}
+
 
 /* ==========================================================================
    BREAKPOINT 5: Large / Widescreen Desktop (1536px and up)
@@ -386,3 +654,70 @@ textarea {
     
   }
 }
+.case-study {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    background-color: #f8f8f4;
+}
+
+.case-study-image {
+    width: 50%;
+    max-width: 550px;
+}
+
+.case-study-image img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.case-study-content {
+    width: 45%;
+    max-width: 450px;
+}
+
+.case-study-content h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.case-study-content p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+.case-study-button {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 14px 22px;
+    font-family: monospace;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-button:hover {
+    background-color: #444444;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .case-study-image,
+    .case-study-content {
+        width: 100%;
+    }
+}
+
